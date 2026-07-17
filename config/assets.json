@@ -1,0 +1,6 @@
+[
+  {"asset_id":"executive_arr","name":"Executive ARR Scorecard","owner":"Finance Analytics","tier":1,"freshness_sla_hours":8,"volume_threshold_pct":0.25,"max_runtime_seconds":420,"expected_schema":"arr_v3"},
+  {"asset_id":"customer_360","name":"Customer 360 Model","owner":"Enterprise Analytics","tier":1,"freshness_sla_hours":12,"volume_threshold_pct":0.30,"max_runtime_seconds":600,"expected_schema":"customer_v5"},
+  {"asset_id":"product_usage","name":"Product Usage Daily","owner":"Product Analytics","tier":2,"freshness_sla_hours":24,"volume_threshold_pct":0.35,"max_runtime_seconds":900,"expected_schema":"usage_v2"},
+  {"asset_id":"sales_pipeline","name":"Sales Pipeline Mart","owner":"GTM Analytics","tier":2,"freshness_sla_hours":24,"volume_threshold_pct":0.30,"max_runtime_seconds":480,"expected_schema":"pipeline_v4"}
+]

@@ -1,0 +1,12 @@
+name: reliability-quality
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python3 src/generate_telemetry.py
+      - run: python3 src/run_monitor.py
+      - run: python3 -m unittest discover -s tests -v
